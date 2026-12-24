@@ -1,3 +1,5 @@
+> **Repository context:** This repository is a fork of [PetalsOnWind/Statistics-and-Econometrics-for-Data-Science](https://github.com/PetalsOnWind/Statistics-and-Econometrics-for-Data-Science). The documentation below describes the upstream project. Fork ownership alone does not establish authorship of its implementation.
+
 Possible project for Kharagpur Winter of Code 2020
 
 # Statistics and Econometrics for Data Science
